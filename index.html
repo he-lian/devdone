@@ -14,23 +14,23 @@
         }
         
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #1f2937;
         }
         
         /* 页面容器 */
         .container {
-            max-width: 1200px;
+            max-width: 1280px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 24px;
         }
         
         /* 头部样式 */
         header {
             background: #fff;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            padding: 20px 0;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            padding: 16px 0;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -42,67 +42,332 @@
             align-items: center;
         }
         
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        
         .logo {
             font-size: 24px;
+            font-weight: 700;
+            color: #2563eb;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
             font-weight: bold;
+        }
+        
+        /* 导航样式 */
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+        
+        .nav-link {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.2s;
+            border-radius: 6px;
+        }
+        
+        .nav-link:hover {
+            color: #2563eb;
+            background: #f3f4f6;
+        }
+        
+        .nav-arrow {
+            font-size: 12px;
+        }
+        
+        /* 下拉菜单 */
+        .dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            min-width: 280px;
+            padding: 12px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s;
+        }
+        
+        .nav-item:hover .dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .dropdown-section {
+            padding: 12px;
+        }
+        
+        .dropdown-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #9ca3af;
+            font-weight: 600;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+        
+        .dropdown-link {
+            display: block;
+            padding: 10px 12px;
+            color: #374151;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        
+        .dropdown-link:hover {
+            background: #f3f4f6;
             color: #2563eb;
         }
         
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-        }
-        
-        nav a {
+        /* 按钮样式 */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: 8px;
             text-decoration: none;
-            color: #333;
-            font-weight: 500;
-            transition: color 0.3s;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+            gap: 8px;
         }
         
-        nav a:hover {
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+        
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+        
+        .btn-outline {
+            border: 2px solid #2563eb;
+            color: #2563eb;
+            background: transparent;
+        }
+        
+        .btn-outline:hover {
+            background: #2563eb;
+            color: white;
+        }
+        
+        /* Header Right */
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .contact-link {
+            color: #374151;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-link:hover {
             color: #2563eb;
         }
         
         /* Hero区域 */
         .hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
             color: white;
-            padding: 100px 0;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
             text-align: center;
         }
         
         .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
+            font-size: 64px;
+            font-weight: 800;
+            margin-bottom: 24px;
+            line-height: 1.1;
+            letter-spacing: -2px;
         }
         
         .hero p {
             font-size: 20px;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
             opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
         }
         
-        .btn {
-            display: inline-block;
-            background: #fff;
-            color: #667eea;
-            padding: 15px 40px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: transform 0.3s, box-shadow 0.3s;
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
         }
         
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        .hero-image {
+            margin-top: 60px;
+        }
+        
+        .placeholder-image {
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            border: 2px dashed rgba(255,255,255,0.2);
+            border-radius: 16px;
+            padding: 80px 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+        
+        .placeholder-icon {
+            font-size: 64px;
+            opacity: 0.5;
+        }
+        
+        .placeholder-text {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+        }
+        
+        /* 客户Logo滚动 */
+        .client-logos {
+            background: #f8fafc;
+            padding: 48px 0;
+            overflow: hidden;
+        }
+        
+        .client-logos-title {
+            text-align: center;
+            color: #64748b;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 32px;
+        }
+        
+        .logos-scroll {
+            display: flex;
+            gap: 48px;
+            animation: scroll 30s linear infinite;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        .logo-item {
+            flex-shrink: 0;
+            opacity: 0.6;
+            filter: grayscale(100%);
+            transition: all 0.3s;
+        }
+        
+        .logo-item:hover {
+            opacity: 1;
+            filter: grayscale(0%);
+        }
+        
+        .logo-placeholder {
+            background: #e2e8f0;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #94a3b8;
+            white-space: nowrap;
+        }
+        
+        /* 统计数字 */
+        .stats {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 56px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .stat-label {
+            color: #64748b;
+            font-size: 16px;
+            margin-top: 8px;
         }
         
         /* 服务区域 */
         .services {
-            padding: 80px 0;
+            padding: 100px 0;
             background: #f8fafc;
         }
         
@@ -112,89 +377,425 @@
         }
         
         .section-title h2 {
-            font-size: 36px;
-            margin-bottom: 15px;
+            font-size: 42px;
+            margin-bottom: 16px;
+            font-weight: 800;
+        }
+        
+        .section-title p {
+            color: #64748b;
+            font-size: 18px;
         }
         
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
         }
         
         .service-card {
             background: white;
             padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            transition: transform 0.3s, box-shadow 0.3s;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
         }
         
         .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.12);
         }
         
-        .service-icon {
-            font-size: 48px;
-            margin-bottom: 20px;
+        .service-icon-wrapper {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 28px;
         }
         
         .service-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .service-card p {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        
+        .service-link {
+            color: #2563eb;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .section-cta {
+            text-align: center;
+            margin-top: 48px;
+        }
+        
+        /* 团队展示 */
+        .team {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .team-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+        
+        .team-text h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        
+        .team-text p {
+            color: #64748b;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 32px;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .team-member {
+            text-align: center;
+        }
+        
+        .member-photo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+            border-radius: 50%;
+            margin: 0 auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+        
+        .member-name {
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .member-role {
+            color: #64748b;
+            font-size: 14px;
+        }
+        
+        /* 客户评价 */
+        .testimonials {
+            padding: 100px 0;
+            background: #f8fafc;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 48px;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-quote {
+            font-size: 22px;
+            line-height: 1.7;
+            margin-bottom: 32px;
+            color: #1f2937;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .author-photo {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
             font-size: 24px;
-            margin-bottom: 15px;
+        }
+        
+        .author-info h4 {
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .author-info p {
+            color: #64748b;
+            font-size: 14px;
+        }
+        
+        /* 联系表单 */
+        .contact-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+            color: white;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+        }
+        
+        .contact-text h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        
+        .contact-text p {
+            color: rgba(255,255,255,0.8);
+            font-size: 18px;
+            line-height: 1.8;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 48px;
+            border-radius: 16px;
+            color: #1f2937;
+        }
+        
+        .contact-form h3 {
+            font-size: 24px;
+            margin-bottom: 32px;
+            font-weight: 700;
+        }
+        
+        .form-group {
+            margin-bottom: 24px;
+        }
+        
+        .form-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .form-label span {
+            color: #ef4444;
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        
+        .form-text {
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 16px;
+        }
+        
+        .form-text a {
+            color: #2563eb;
         }
         
         /* 页脚 */
         footer {
-            background: #1e293b;
+            background: #0f172a;
             color: white;
-            padding: 60px 0 30px;
+            padding: 80px 0 32px;
         }
         
-        .footer-content {
+        .footer-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 40px;
-            margin-bottom: 40px;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
         }
         
-        .footer-section h4 {
+        .footer-brand {
+            max-width: 300px;
+        }
+        
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .footer-brand p {
+            color: #94a3b8;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: #1e293b;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #94a3b8;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        
+        .social-link:hover {
+            background: #2563eb;
+            color: white;
+        }
+        
+        .footer-title {
+            font-weight: 700;
             margin-bottom: 20px;
-            font-size: 18px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
         
-        .footer-section ul {
+        .footer-links {
             list-style: none;
         }
         
-        .footer-section a {
-            color: #cbd5e1;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 10px;
-            transition: color 0.3s;
+        .footer-links li {
+            margin-bottom: 12px;
         }
         
-        .footer-section a:hover {
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
             color: white;
         }
         
         .footer-bottom {
-            text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid #334155;
-            color: #94a3b8;
+            padding-top: 32px;
+            border-top: 1px solid #1e293b;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #64748b;
+            font-size: 14px;
+        }
+        
+        .footer-bottom-links {
+            display: flex;
+            gap: 24px;
+        }
+        
+        .footer-bottom-links a {
+            color: #64748b;
+            text-decoration: none;
+        }
+        
+        .footer-bottom-links a:hover {
+            color: white;
         }
         
         /* 响应式设计 */
-        @media (max-width: 768px) {
+        @media (max-width: 1024px) {
             .hero h1 {
-                font-size: 32px;
+                font-size: 48px;
             }
             
-            nav ul {
-                display: none; /* 移动端可改为汉堡菜单 */
+            .team-content,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                gap: 16px;
             }
         }
     </style>
@@ -203,90 +804,359 @@
     <header>
         <div class="container">
             <div class="header-content">
-                <div class="logo">GetDevDone</div>
-                <nav>
-                    <ul>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </nav>
+                <div class="header-left">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">G</div>
+                        GetDevDone
+                    </a>
+                    <nav>
+                        <div class="nav-item">
+                            <a href="#" class="nav-link">
+                                Services
+                                <span class="nav-arrow">▼</span>
+                            </a>
+                            <div class="dropdown">
+                                <div class="dropdown-section">
+                                    <div class="dropdown-title">AI & Engineering</div>
+                                    <a href="#" class="dropdown-link">AI Engineering</a>
+                                    <a href="#" class="dropdown-link">AI Studio</a>
+                                </div>
+                                <div class="dropdown-section">
+                                    <div class="dropdown-title">Web Development</div>
+                                    <a href="#" class="dropdown-link">Custom Website Development</a>
+                                    <a href="#" class="dropdown-link">WordPress Development</a>
+                                    <a href="#" class="dropdown-link">Drupal Development</a>
+                                    <a href="#" class="dropdown-link">Craft CMS Development</a>
+                                </div>
+                                <div class="dropdown-section">
+                                    <div class="dropdown-title">Front-end</div>
+                                    <a href="#" class="dropdown-link">Front-end Development</a>
+                                    <a href="#" class="dropdown-link">React JS Development</a>
+                                    <a href="#" class="dropdown-link">Figma to HTML</a>
+                                </div>
+                                <div class="dropdown-section">
+                                    <div class="dropdown-title">eCommerce</div>
+                                    <a href="#" class="dropdown-link">eCommerce Development</a>
+                                    <a href="#" class="dropdown-link">Shopify Development</a>
+                                    <a href="#" class="dropdown-link">BigCommerce Development</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="#" class="nav-link">
+                                About
+                                <span class="nav-arrow">▼</span>
+                            </a>
+                            <div class="dropdown">
+                                <div class="dropdown-section">
+                                    <a href="#" class="dropdown-link">Our Company</a>
+                                    <a href="#" class="dropdown-link">Who We Are</a>
+                                    <a href="#" class="dropdown-link">Information Security</a>
+                                    <a href="#" class="dropdown-link">FAQ</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="#" class="nav-link">Case Studies</a>
+                        </div>
+                        <div class="nav-item">
+                            <a href="#" class="nav-link">Blog</a>
+                        </div>
+                    </nav>
+                </div>
+                <div class="header-right">
+                    <a href="#" class="contact-link">Chat</a>
+                    <a href="tel:+18887249414" class="contact-link">+1.888.724.9414</a>
+                    <a href="#" class="btn btn-outline">Order Now</a>
+                    <a href="#" class="btn btn-primary">Get In Touch</a>
+                </div>
             </div>
         </div>
     </header>
 
     <section class="hero">
         <div class="container">
-            <h1>Engineering Partner<br>for Digital Agencies</h1>
-            <p>21 years of reliable delivery protecting client relationships, expanding agency capacity, and driving scale</p>
-            <a href="#contact" class="btn">Let's Discuss Your Project</a>
+            <div class="hero-content">
+                <h1>ENGINEERING PARTNER<br>FOR DIGITAL AGENCIES</h1>
+                <p>21 years of reliable delivery protecting client relationships, expanding agency capacity, and driving scale</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" style="font-size: 16px; padding: 16px 32px;">
+                        Let's Discuss Your Project
+                        <span>→</span>
+                    </a>
+                    <a href="#" class="btn btn-secondary" style="font-size: 16px; padding: 16px 32px; background: rgba(255,255,255,0.15); color: white;">
+                        View Case Studies
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <div class="placeholder-image">
+                        <div class="placeholder-icon">🖼️</div>
+                        <div class="placeholder-text">Hero Image Placeholder</div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="client-logos">
+        <div class="container">
+            <div class="client-logos-title">Trusted by 15,000+ agencies in the US and Europe</div>
+            <div class="logos-scroll">
+                <div class="logo-item"><div class="logo-placeholder">Company A</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company B</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company C</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company D</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company E</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company F</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company G</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company H</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company A</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company B</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company C</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company D</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company E</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company F</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company G</div></div>
+                <div class="logo-item"><div class="logo-placeholder">Company H</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">Engagement start</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">21</div>
+                    <div class="stat-label">Years trusted by agencies worldwide</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">131K+</div>
+                    <div class="stat-label">Projects delivered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
         <div class="container">
             <div class="section-title">
-                <h2>Engineering and Delivery Capabilities</h2>
-                <p>Predictable delivery that keeps agencies moving fast</p>
+                <h2>Engineering and delivery capabilities</h2>
+                <p>Predictable delivery that keeps agencies moving fast, margins healthy, and client trust intact</p>
             </div>
             <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🧠</div>
-                    <h3>AI Engineering</h3>
-                    <p>AI website prototype-to-production, AI features for websites and eCommerce</p>
+                <a href="#" class="service-card">
+                    <div class="service-icon-wrapper">🧠</div>
+                    <h3>AI engineering</h3>
+                    <p>AI website prototype-to-production, AI features for websites and eCommerce, AI-generated code rescue — all integrated into agency delivery.</p>
+                    <span class="service-link">Learn more →</span>
+                </a>
+                <a href="#" class="service-card">
+                    <div class="service-icon-wrapper">💻</div>
+                    <h3>Website development</h3>
+                    <p>Custom builds, CMS solutions, landing pages, migrations, and support. Structured to fit agency processes, guard deadlines, and satisfy clients.</p>
+                    <span class="service-link">Learn more →</span>
+                </a>
+                <a href="#" class="service-card">
+                    <div class="service-icon-wrapper">🎨</div>
+                    <h3>Front-end development</h3>
+                    <p>Production-ready front-ends from design-to-code. Fast, performant, browser-consistent, extensible code.</p>
+                    <span class="service-link">Learn more →</span>
+                </a>
+                <a href="#" class="service-card">
+                    <div class="service-icon-wrapper">🛒</div>
+                    <h3>eCommerce development</h3>
+                    <p>White-label solutions for agencies, retail brands, and multi-market teams. Stable integrations, quality at every layer, analytics for budget and growth.</p>
+                    <span class="service-link">Learn more →</span>
+                </a>
+                <a href="#" class="service-card">
+                    <div class="service-icon-wrapper">✨</div>
+                    <h3>Digital design</h3>
+                    <p>Production-ready UI, UX research, design systems, campaign assets. Governed standards and consistency across websites, campaigns, and products.</p>
+                    <span class="service-link">Learn more →</span>
+                </a>
+            </div>
+            <div class="section-cta">
+                <a href="#contact" class="btn btn-primary">Book Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <div class="team-content">
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-photo">👤</div>
+                        <div class="member-name">Tatyana Tsapko</div>
+                        <div class="member-role">Project Manager</div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-photo">👤</div>
+                        <div class="member-name">Oleksandr Nochovka</div>
+                        <div class="member-role">Project Manager</div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-photo">👤</div>
+                        <div class="member-name">Sofiia Demchenko</div>
+                        <div class="member-role">Project Manager</div>
+                    </div>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">💻</div>
-                    <h3>Website Development</h3>
-                    <p>Custom builds, CMS solutions, landing pages, migrations, and support</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🎨</div>
-                    <h3>Front-end Development</h3>
-                    <p>Production-ready front-ends from design-to-code</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🛒</div>
-                    <h3>eCommerce Development</h3>
-                    <p>White-label solutions for agencies, retail brands, and multi-market teams</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">✨</div>
-                    <h3>Digital Design</h3>
-                    <p>Production-ready UI, UX research, design systems, campaign assets</p>
+                <div class="team-text">
+                    <h2>Your delivery team</h2>
+                    <p>Delivery is coordinated by a dedicated project manager, supported by a stable team of engineers and QA specialists. This guarantees scope control, continuity, and alignment with your workflow.</p>
+                    <a href="#contact" class="btn btn-primary">Talk to Delivery Expert</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer id="contact">
+    <section class="testimonials">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>GetDevDone</h4>
-                    <p>Engineering partner for digital agencies</p>
+            <div class="section-title">
+                <h2>What our partners say</h2>
+                <p>Feedback from agencies and teams who rely on us for day-to-day delivery.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"Over an eleven-year partnership, GetDevDone has delivered every site build — whether green-field or mid-stream — on schedule and within budget, all while guiding us to the most effective technical choices."</div>
+                <div class="testimonial-author">
+                    <div class="author-photo">D</div>
+                    <div class="author-info">
+                        <h4>Dylan Clayton Bost</h4>
+                        <p>Co-Founder & CEO, Sunny HQ</p>
+                    </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-text">
+                    <h2>Take the profit-first step</h2>
+                    <p>A first delivery task tells you more than ten sales calls.<br><br>Agencies work with us to cut rework, protect margins, and keep their team focused on what matters.</p>
+                </div>
+                <div class="contact-form">
+                    <h3>Request for services</h3>
+                    <form>
+                        <div class="form-group">
+                            <label class="form-label">Name <span>*</span></label>
+                            <input type="text" class="form-input" placeholder="Enter your name">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Business email address <span>*</span></label>
+                                <input type="email" class="form-input" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone <span>*</span></label>
+                                <input type="tel" class="form-input" placeholder="+1 (555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-textarea" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Attach file</label>
+                            <input type="file" class="form-input">
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 16px; padding: 16px;">
+                            Submit your request
+                        </button>
+                        <p class="form-text">By submitting your request, you agree to our <a href="#">Terms & Conditions</a>, accept our <a href="#">Privacy Policy</a>, and consent to the processing of your personal data.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon" style="width: 32px; height: 32px; font-size: 18px;">G</div>
+                        GetDevDone
+                    </div>
+                    <p>Engineering partner for digital agencies</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">f</a>
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-title">Navigation</div>
+                    <ul class="footer-links">
                         <li><a href="#">AI Studio</a></li>
-                        <li><a href="#">Web Development</a></li>
-                        <li><a href="#">eCommerce</a></li>
-                        <li><a href="#">Digital Design</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Services for Agencies</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Who We Are</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <ul>
+                <div>
+                    <div class="footer-title">Get in touch</div>
+                    <ul class="footer-links">
                         <li><a href="mailto:service@getdevdone.com">service@getdevdone.com</a></li>
-                        <li><a href="tel:+1.888.724.9414">+1.888.724.9414</a></li>
+                        <li><a href="tel:+18887249414">+1.888.724.9414</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-title">Legal</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Services</a></li>
+                        <li><a href="#">AI Tools Register</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 GetDevDone. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Services</a>
+                    <a href="#">AI Tools Register</a>
+                </div>
             </div>
         </div>
     </footer>
+
+    <script>
+        // 简单的下拉菜单交互增强
+        document.addEventListener('DOMContentLoaded', function() {
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#') {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // 表单提交
+            const form = document.querySelector('form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you! Your request has been submitted.');
+                });
+            }
+        });
+    </script>
 </body>
 </html>
