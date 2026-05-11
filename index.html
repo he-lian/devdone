@@ -1,12 +1,35 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
+    <title>Engineering Partner for Digital Agencies - GetDevDone™</title>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Engineering Partner for Digital Agencies - GetDevDone</title>
+    <meta name="format-detection" content="telephone=no">
     <meta name="description" content="Engineering partner for digital agencies delivering reliable white-label website, front-end, eCommerce development, digital design &amp; AI engineering services.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" href="https://getdevdone.com/images/favicon.ico" sizes="any">
+    <link rel="icon" href="https://getdevdone.com/images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="https://getdevdone.com/images/apple-touch-icon.png">
+    
+    <link rel="canonical" href="https://getdevdone.com/">
+    
+    <meta property="og:title" content="Engineering Partner for Digital Agencies - GetDevDone™">
+    <meta property="og:description" content="Engineering partner for digital agencies delivering reliable white-label website, front-end, eCommerce development, digital design &amp; AI engineering services.">
+    <meta property="og:image" content="https://getdevdone.com/images/og-image-how-websites.webp">
+    <meta property="og:url" content="https://getdevdone.com/">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Engineering Partner for Digital Agencies - GetDevDone™">
+    <meta name="twitter:description" content="Engineering partner for digital agencies delivering reliable white-label website, front-end, eCommerce development, digital design &amp; AI engineering services.">
+    <meta name="twitter:image" content="https://getdevdone.com/images/og-image-how-websites.webp">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
     <style>
-        /* 基础样式重置 */
         * {
             margin: 0;
             padding: 0;
@@ -14,19 +37,23 @@
         }
         
         body {
-            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
             color: #1f2937;
         }
         
-        /* 页面容器 */
         .container {
             max-width: 1280px;
             margin: 0 auto;
             padding: 0 24px;
         }
         
-        /* 头部样式 */
+        .container--top {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
         header {
             background: #fff;
             box-shadow: 0 2px 12px rgba(0,0,0,0.08);
@@ -36,53 +63,77 @@
             z-index: 1000;
         }
         
-        .header-content {
+        .header-logo {
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
-        }
-        
-        .header-left {
-            display: flex;
-            align-items: center;
-            gap: 32px;
         }
         
         .logo {
-            font-size: 24px;
-            font-weight: 700;
-            color: #2563eb;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-link {
+            display: flex;
+            align-items: center;
             text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
         
-        .logo-icon {
-            width: 40px;
-            height: 40px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: bold;
+        .logo-image {
+            height: 32px;
+            width: auto;
         }
         
-        /* 导航样式 */
+        .nav-opener {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+        }
+        
+        .header-contacts {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+        
+        .contact {
+            color: #374151;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.2s;
+        }
+        
+        .contact:hover {
+            color: #2563eb;
+        }
+        
         nav {
+            flex: 1;
+        }
+        
+        .nav {
             display: flex;
             align-items: center;
             gap: 8px;
+            list-style: none;
         }
         
-        .nav-item {
+        .nav li {
             position: relative;
         }
         
-        .nav-link {
-            text-decoration: none;
+        .drop-name {
             color: #374151;
             font-weight: 500;
             padding: 12px 16px;
@@ -91,72 +142,140 @@
             gap: 4px;
             transition: color 0.2s;
             border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
         }
         
-        .nav-link:hover {
+        .drop-name:hover {
             color: #2563eb;
             background: #f3f4f6;
         }
         
-        .nav-arrow {
-            font-size: 12px;
-        }
-        
-        /* 下拉菜单 */
-        .dropdown {
+        .nav-drop {
             position: absolute;
             top: 100%;
             left: 0;
             background: white;
             border-radius: 12px;
             box-shadow: 0 10px 40px rgba(0,0,0,0.15);
-            min-width: 280px;
-            padding: 12px;
+            min-width: 320px;
+            padding: 16px;
             opacity: 0;
             visibility: hidden;
             transform: translateY(10px);
             transition: all 0.3s;
+            z-index: 1000;
         }
         
-        .nav-item:hover .dropdown {
+        .nav-drop--with-bullet-2 {
+            min-width: 600px;
+        }
+        
+        .nav li:hover .nav-drop {
             opacity: 1;
             visibility: visible;
             transform: translateY(0);
         }
         
-        .dropdown-section {
-            padding: 12px;
+        .category-level-1-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
         }
         
-        .dropdown-title {
+        .category-level-1-item {
+            padding: 8px 0;
+        }
+        
+        .category-level-1-title {
             font-size: 12px;
             text-transform: uppercase;
             color: #9ca3af;
             font-weight: 600;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
             letter-spacing: 0.5px;
+            display: block;
         }
         
-        .dropdown-link {
+        .category-level-1-title--link {
+            text-decoration: none;
+            color: #111827;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: none;
+        }
+        
+        .category-level-2-list {
+            list-style: none;
+        }
+        
+        .category-level-2-item {
+            margin-bottom: 8px;
+        }
+        
+        .category-level-2-link {
             display: block;
-            padding: 10px 12px;
+            padding: 8px 0;
             color: #374151;
             text-decoration: none;
-            border-radius: 6px;
+            border-radius: 4px;
             transition: all 0.2s;
+            font-size: 14px;
         }
         
-        .dropdown-link:hover {
-            background: #f3f4f6;
+        .category-level-2-link:hover {
             color: #2563eb;
         }
         
-        /* 按钮样式 */
+        .category-level-3-list {
+            list-style: none;
+            margin-top: 8px;
+            padding-left: 12px;
+        }
+        
+        .category-level-3-item {
+            margin-bottom: 4px;
+        }
+        
+        .category-level-3-link {
+            display: block;
+            padding: 4px 0;
+            color: #6b7280;
+            text-decoration: none;
+            font-size: 13px;
+            transition: color 0.2s;
+        }
+        
+        .category-level-3-link:hover {
+            color: #2563eb;
+        }
+        
+        .nav-drop ul {
+            list-style: none;
+        }
+        
+        .nav-drop ul li {
+            margin-bottom: 8px;
+        }
+        
+        .nav-drop ul li a {
+            display: block;
+            padding: 8px 0;
+            color: #374151;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        
+        .nav-drop ul li a:hover {
+            color: #2563eb;
+        }
+        
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 12px 24px;
+            padding: 14px 28px;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 600;
@@ -165,210 +284,159 @@
             cursor: pointer;
             border: none;
             gap: 8px;
+            font-family: 'Inter Tight', sans-serif;
         }
         
         .btn-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-        }
-        
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
-        }
-        
-        .btn-secondary {
-            background: #f3f4f6;
-            color: #374151;
-        }
-        
-        .btn-secondary:hover {
-            background: #e5e7eb;
-        }
-        
-        .btn-outline {
-            border: 2px solid #2563eb;
-            color: #2563eb;
-            background: transparent;
-        }
-        
-        .btn-outline:hover {
             background: #2563eb;
             color: white;
         }
         
-        /* Header Right */
-        .header-right {
-            display: flex;
-            align-items: center;
-            gap: 16px;
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
         }
         
-        .contact-link {
-            color: #374151;
-            text-decoration: none;
-            font-weight: 500;
-        }
-        
-        .contact-link:hover {
+        .button-outlined .link {
+            border: 2px solid #2563eb;
             color: #2563eb;
+            background: transparent;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s;
         }
         
-        /* Hero区域 */
-        .hero {
-            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
+        .button-outlined .link:hover {
+            background: #2563eb;
             color: white;
-            padding: 120px 0 80px;
+        }
+        
+        .section-hero {
             position: relative;
             overflow: hidden;
+            background: #1e1b4b;
         }
         
-        .hero::before {
-            content: '';
+        .section-hero .image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+        
+        .section-hero .list {
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
             bottom: 0;
-            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            display: flex;
+            align-items: center;
         }
         
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            text-align: center;
+        .section-hero .item {
+            width: 100%;
         }
         
-        .hero h1 {
+        .section-hero .highlight {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 64px;
             font-weight: 800;
             margin-bottom: 24px;
             line-height: 1.1;
             letter-spacing: -2px;
+            color: white;
         }
         
-        .hero p {
+        .section-hero .highlight--large {
+            font-size: 72px;
+        }
+        
+        .section-hero .text {
             font-size: 20px;
             margin-bottom: 40px;
-            opacity: 0.9;
+            opacity: 0.95;
             max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
+            color: rgba(255,255,255,0.9);
+            line-height: 1.6;
         }
         
-        .hero-buttons {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            flex-wrap: wrap;
+        .marquee {
+            margin-top: 80px;
         }
         
-        .hero-image {
-            margin-top: 60px;
-        }
-        
-        .placeholder-image {
-            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
-            border: 2px dashed rgba(255,255,255,0.2);
-            border-radius: 16px;
-            padding: 80px 40px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-        }
-        
-        .placeholder-icon {
-            font-size: 64px;
-            opacity: 0.5;
-        }
-        
-        .placeholder-text {
-            color: rgba(255,255,255,0.6);
-            font-size: 14px;
-        }
-        
-        /* 客户Logo滚动 */
-        .client-logos {
-            background: #f8fafc;
-            padding: 48px 0;
-            overflow: hidden;
-        }
-        
-        .client-logos-title {
+        .marquee-title {
             text-align: center;
-            color: #64748b;
+            color: rgba(255,255,255,0.8);
             font-size: 14px;
             text-transform: uppercase;
             letter-spacing: 2px;
             margin-bottom: 32px;
+            font-weight: 600;
         }
         
-        .logos-scroll {
+        .text-body-16-m {
+            font-size: 16px;
+        }
+        
+        .marquee-list {
             display: flex;
             gap: 48px;
-            animation: scroll 30s linear infinite;
+            animation: marquee 30s linear infinite;
+            align-items: center;
         }
         
-        @keyframes scroll {
+        @keyframes marquee {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
         
-        .logo-item {
+        .marquee-item {
             flex-shrink: 0;
-            opacity: 0.6;
-            filter: grayscale(100%);
-            transition: all 0.3s;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+            height: auto;
         }
         
-        .logo-item:hover {
+        .marquee-item:hover {
             opacity: 1;
-            filter: grayscale(0%);
         }
         
-        .logo-placeholder {
-            background: #e2e8f0;
-            padding: 16px 32px;
-            border-radius: 8px;
-            font-weight: 600;
-            color: #94a3b8;
-            white-space: nowrap;
+        .section-porcelain {
+            background: #f8fafc;
         }
         
-        /* 统计数字 */
-        .stats {
+        .section-numbers {
             padding: 80px 0;
-            background: white;
         }
         
-        .stats-grid {
+        .section-numbers .list {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 48px;
             text-align: center;
         }
         
-        .stat-number {
+        .section-numbers .title {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 56px;
             font-weight: 800;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #1f2937;
+            margin-bottom: 8px;
         }
         
-        .stat-label {
+        .section-numbers .details {
             color: #64748b;
             font-size: 16px;
-            margin-top: 8px;
+            font-weight: 500;
         }
         
-        /* 服务区域 */
         .services {
             padding: 100px 0;
-            background: #f8fafc;
+            background: #fff;
         }
         
         .section-title {
@@ -377,9 +445,11 @@
         }
         
         .section-title h2 {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 42px;
             margin-bottom: 16px;
             font-weight: 800;
+            color: #1f2937;
         }
         
         .section-title p {
@@ -402,17 +472,19 @@
             text-decoration: none;
             color: inherit;
             display: block;
+            border: 1px solid #e5e7eb;
         }
         
         .service-card:hover {
             transform: translateY(-8px);
             box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+            border-color: #2563eb;
         }
         
         .service-icon-wrapper {
             width: 56px;
             height: 56px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #eff6ff;
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -422,9 +494,11 @@
         }
         
         .service-card h3 {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 22px;
             margin-bottom: 12px;
             font-weight: 700;
+            color: #1f2937;
         }
         
         .service-card p {
@@ -446,10 +520,9 @@
             margin-top: 48px;
         }
         
-        /* 团队展示 */
         .team {
             padding: 100px 0;
-            background: white;
+            background: #f8fafc;
         }
         
         .team-content {
@@ -460,9 +533,11 @@
         }
         
         .team-text h2 {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 42px;
             margin-bottom: 20px;
             font-weight: 800;
+            color: #1f2937;
         }
         
         .team-text p {
@@ -480,6 +555,10 @@
         
         .team-member {
             text-align: center;
+            padding: 24px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
         }
         
         .member-photo {
@@ -497,6 +576,7 @@
         .member-name {
             font-weight: 700;
             margin-bottom: 4px;
+            color: #1f2937;
         }
         
         .member-role {
@@ -504,17 +584,15 @@
             font-size: 14px;
         }
         
-        /* 客户评价 */
         .testimonials {
             padding: 100px 0;
-            background: #f8fafc;
+            background: white;
         }
         
         .testimonial-card {
-            background: white;
+            background: #f8fafc;
             padding: 48px;
             border-radius: 16px;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
             max-width: 900px;
             margin: 0 auto;
         }
@@ -535,7 +613,7 @@
         .author-photo {
             width: 64px;
             height: 64px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #2563eb;
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -548,6 +626,7 @@
         .author-info h4 {
             font-weight: 700;
             margin-bottom: 4px;
+            color: #1f2937;
         }
         
         .author-info p {
@@ -555,10 +634,9 @@
             font-size: 14px;
         }
         
-        /* 联系表单 */
         .contact-section {
             padding: 100px 0;
-            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+            background: #1e1b4b;
             color: white;
         }
         
@@ -569,6 +647,7 @@
         }
         
         .contact-text h2 {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 48px;
             margin-bottom: 20px;
             font-weight: 800;
@@ -588,6 +667,7 @@
         }
         
         .contact-form h3 {
+            font-family: 'Inter Tight', sans-serif;
             font-size: 24px;
             margin-bottom: 32px;
             font-weight: 700;
@@ -646,7 +726,6 @@
             color: #2563eb;
         }
         
-        /* 页脚 */
         footer {
             background: #0f172a;
             color: white;
@@ -752,9 +831,8 @@
             color: white;
         }
         
-        /* 响应式设计 */
         @media (max-width: 1024px) {
-            .hero h1 {
+            .section-hero .highlight {
                 font-size: 48px;
             }
             
@@ -766,18 +844,34 @@
             .footer-grid {
                 grid-template-columns: 1fr 1fr;
             }
+            
+            .category-level-1-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-drop--with-bullet-2 {
+                min-width: 320px;
+            }
         }
         
         @media (max-width: 768px) {
-            nav {
+            .header-content {
                 display: none;
             }
             
-            .hero h1 {
+            .nav-opener {
+                display: block;
+            }
+            
+            .section-hero .highlight {
                 font-size: 36px;
             }
             
-            .stats-grid {
+            .section-hero .highlight--large {
+                font-size: 42px;
+            }
+            
+            .section-numbers .list {
                 grid-template-columns: 1fr;
             }
             
@@ -799,143 +893,280 @@
             }
         }
     </style>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://getdevdone.com/#website",
+          "url": "https://getdevdone.com/",
+          "name": "GetDevDone"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://getdevdone.com/#organization",
+          "name": "GetDevDone",
+          "url": "https://getdevdone.com/",
+          "description": "Engineering partner for digital agencies delivering reliable white-label website, front-end, eCommerce development, digital design & AI engineering services.",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://getdevdone.com/#/schema/logo/image/",
+            "url": "https://getdevdone.com/images/header/logo-gdd.svg",
+            "contentUrl": "https://getdevdone.com/images/header/logo-gdd.svg",
+            "caption": "GetDevDone™",
+            "width": 180,
+            "height": 32
+          },
+          "image": {
+            "@id": "https://getdevdone.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/getdevdone/",
+            "https://www.facebook.com/getdevdone/",
+            "https://x.com/GetDevDone"
+          ],
+          "email": "service@getdevdone.com",
+          "telephone": "+1.888.724.9414",
+          "foundingDate": "2005",
+          "numberOfEmployees": {
+            "@type": "QuantitativeValue",
+            "minValue": 250,
+            "maxValue": 999
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "201 Spear Street, Suite 1100",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94105",
+            "addressCountry": "US"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "telephone": "+1.888.724.9414",
+              "email": "service@getdevdone.com",
+              "availableLanguage": "English",
+              "areaServed": "Worldwide",
+              "url": "https://getdevdone.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://getdevdone.com/#webpage",
+          "url": "https://getdevdone.com/",
+          "name": "Engineering Partner for Digital Agencies",
+          "description": "Engineering partner for digital agencies delivering reliable white-label website, front-end, eCommerce development, digital design &amp; AI engineering services.",
+          "inLanguage": "en-US",
+          "dateModified": "2026-04-27T08:47:00+00:00"
+        }
+      ]
+    }
+    </script>
 </head>
-<body>
-    <header>
+<body class="index-page">
+    <header id="header" role="banner" class="header">
         <div class="container">
-            <div class="header-content">
-                <div class="header-left">
-                    <a href="#" class="logo">
-                        <div class="logo-icon">G</div>
-                        GetDevDone
+            <div class="header-logo">
+                <div class="logo">
+                    <a href="/" id="logo" title="GetDevDone" accesskey="1" class="logo-link">
+                        <img src="https://getdevdone.com/images/header/logo-gdd.svg" alt="GetDevDone®" width="190" height="32" class="logo-image">
                     </a>
-                    <nav>
-                        <div class="nav-item">
-                            <a href="#" class="nav-link">
-                                Services
-                                <span class="nav-arrow">▼</span>
-                            </a>
-                            <div class="dropdown">
-                                <div class="dropdown-section">
-                                    <div class="dropdown-title">AI & Engineering</div>
-                                    <a href="#" class="dropdown-link">AI Engineering</a>
-                                    <a href="#" class="dropdown-link">AI Studio</a>
-                                </div>
-                                <div class="dropdown-section">
-                                    <div class="dropdown-title">Web Development</div>
-                                    <a href="#" class="dropdown-link">Custom Website Development</a>
-                                    <a href="#" class="dropdown-link">WordPress Development</a>
-                                    <a href="#" class="dropdown-link">Drupal Development</a>
-                                    <a href="#" class="dropdown-link">Craft CMS Development</a>
-                                </div>
-                                <div class="dropdown-section">
-                                    <div class="dropdown-title">Front-end</div>
-                                    <a href="#" class="dropdown-link">Front-end Development</a>
-                                    <a href="#" class="dropdown-link">React JS Development</a>
-                                    <a href="#" class="dropdown-link">Figma to HTML</a>
-                                </div>
-                                <div class="dropdown-section">
-                                    <div class="dropdown-title">eCommerce</div>
-                                    <a href="#" class="dropdown-link">eCommerce Development</a>
-                                    <a href="#" class="dropdown-link">Shopify Development</a>
-                                    <a href="#" class="dropdown-link">BigCommerce Development</a>
+                </div>
+                <a href="#" class="nav-opener" aria-label="Menu">
+                    <span></span>
+                </a>
+            </div>
+            <div class="header-content">
+                <address class="header-contacts">
+                    <a class="contact contact--chat chat chat-link" href="/contact-us.html">Chat</a>
+                    <a class="contact contact--phone" href="tel:+1.888.724.9414">+1.888.724.9414</a>
+                </address>
+                <nav role="navigation">
+                    <ul class="nav">
+                        <li class="is-wide-drop menu-services" tabindex="0">
+                            <span class="drop-name">Services</span>
+                            <div class="nav-drop nav-drop--with-bullet-2">
+                                <div class="category-level-1-list">
+                                    <div class="category-level-1-item">
+                                        <a href="/ai-engineering-services.html" class="category-level-1-title category-level-1-title--link">
+                                            <span class="category-level-1-title-text">AI ENGINEERING</span>
+                                        </a>
+                                        <ul class="category-level-2-list">
+                                            <li class="category-level-2-item">
+                                                <a href="/ai-engineering-services.html" class="category-level-2-link">AI Engineering</a>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/ai-studio.html" class="category-level-2-link">AI Studio</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="category-level-1-item">
+                                        <div class="category-level-1-title"><span class="category-level-1-title-text">WEBSITE DEVELOPMENT</span></div>
+                                        <ul class="category-level-2-list">
+                                            <li class="category-level-2-item">
+                                                <a href="/custom-website-development.html" class="category-level-2-link">Custom Website Development</a>
+                                                <ul class="category-level-3-list">
+                                                    <li class="category-level-3-item">
+                                                        <a href="/wordpress-development-services.html" class="category-level-3-link">WordPress Development</a>
+                                                    </li>
+                                                    <li class="category-level-3-item">
+                                                        <a href="/drupal-development.html" class="category-level-3-link">Drupal Development</a>
+                                                    </li>
+                                                    <li class="category-level-3-item">
+                                                        <a href="/craft-cms-development.html" class="category-level-3-link">Craft CMS Development</a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/low-code-web-development.html" class="category-level-2-link">Low Code/No Code Development</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="category-level-1-item">
+                                        <a href="/ecommerce-web-development.html" class="category-level-1-title category-level-1-title--link">
+                                            <span class="category-level-1-title-text">ECOMMERCE DEVELOPMENT</span>
+                                        </a>
+                                        <ul class="category-level-2-list">
+                                            <li class="category-level-2-item">
+                                                <a href="/ecommerce-web-development.html" class="category-level-2-link">eCommerce Website Development</a>
+                                                <ul class="category-level-3-list">
+                                                    <li class="category-level-3-item">
+                                                        <a href="/shopify-development.html" class="category-level-3-link">Shopify Development</a>
+                                                    </li>
+                                                    <li class="category-level-3-item">
+                                                        <a href="/bigcommerce-development.html" class="category-level-3-link">BigCommerce Development</a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/shopify-theme-development.html" class="category-level-2-link">Shopify Theme Development</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="category-level-1-item">
+                                        <a href="/front-end-development-services.html" class="category-level-1-title category-level-1-title--link">
+                                            <span class="category-level-1-title-text">FRONT-END DEVELOPMENT</span>
+                                        </a>
+                                        <ul class="category-level-2-list">
+                                            <li class="category-level-2-item">
+                                                <a href="/front-end-development-services.html" class="category-level-2-link">Front-End Development Services</a>
+                                                <ul class="category-level-3-list">
+                                                    <li class="category-level-3-item">
+                                                        <a href="/react-js-development.html" class="category-level-3-link">React JS Development</a>
+                                                    </li>
+                                                    <li class="category-level-3-item">
+                                                        <a href="/vue-development.html" class="category-level-3-link">Vue Development</a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/figma-to-html.html" class="category-level-2-link">Figma to HTML</a>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/psd-to-email-templates.html" class="category-level-2-link">HTML Email Development</a>
+                                            </li>
+                                            <li class="category-level-2-item">
+                                                <a href="/html5-banners-development.html" class="category-level-2-link">HTML5 Banners</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="category-level-1-item">
+                                        <a href="/digital-design-services.html" class="category-level-1-title category-level-1-title--link">
+                                            <span class="category-level-1-title-text">DIGITAL DESIGN</span>
+                                        </a>
+                                        <ul class="category-level-2-list">
+                                            <li class="category-level-2-item">
+                                                <a href="/digital-design-services.html" class="category-level-2-link">Digital Design Services</a>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="nav-item">
-                            <a href="#" class="nav-link">
-                                About
-                                <span class="nav-arrow">▼</span>
-                            </a>
-                            <div class="dropdown">
-                                <div class="dropdown-section">
-                                    <a href="#" class="dropdown-link">Our Company</a>
-                                    <a href="#" class="dropdown-link">Who We Are</a>
-                                    <a href="#" class="dropdown-link">Information Security</a>
-                                    <a href="#" class="dropdown-link">FAQ</a>
-                                </div>
+                        </li>
+                        <li class="menu-about" tabindex="0">
+                            <span class="drop-name">About</span>
+                            <div class="nav-drop">
+                                <ul>
+                                    <li><a href="/about-us.html" class="link">Our Company</a></li>
+                                    <li><a href="/who-we-are.html" class="link">Who We Are</a></li>
+                                    <li><a href="/information-security.html" class="link">Information Security</a></li>
+                                    <li><a href="/faq.html" class="link">FAQ</a></li>
+                                </ul>
                             </div>
-                        </div>
-                        <div class="nav-item">
-                            <a href="#" class="nav-link">Case Studies</a>
-                        </div>
-                        <div class="nav-item">
-                            <a href="#" class="nav-link">Blog</a>
-                        </div>
-                    </nav>
-                </div>
-                <div class="header-right">
-                    <a href="#" class="contact-link">Chat</a>
-                    <a href="tel:+18887249414" class="contact-link">+1.888.724.9414</a>
-                    <a href="#" class="btn btn-outline">Order Now</a>
-                    <a href="#" class="btn btn-primary">Get In Touch</a>
-                </div>
+                        </li>
+                        <li>
+                            <a href="/blog/category/case-studies" class="drop-name">Case Studies</a>
+                        </li>
+                        <li class="menu-blog">
+                            <a href="/blog/" class="drop-name">Blog</a>
+                        </li>
+                        <li class="order-now-link">
+                            <a href="/order-now.html" class="drop-name" id="order-now-header-button">Order Now</a>
+                        </li>
+                        <li class="button-outlined">
+                            <a class="js-menu-get-in-touch" href="#contact">Get In Touch</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>ENGINEERING PARTNER<br>FOR DIGITAL AGENCIES</h1>
-                <p>21 years of reliable delivery protecting client relationships, expanding agency capacity, and driving scale</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary" style="font-size: 16px; padding: 16px 32px;">
-                        Let's Discuss Your Project
-                        <span>→</span>
-                    </a>
-                    <a href="#" class="btn btn-secondary" style="font-size: 16px; padding: 16px 32px; background: rgba(255,255,255,0.15); color: white;">
-                        View Case Studies
-                    </a>
+    <section class="section section-hero">
+        <img src="https://getdevdone.com/images/index/hero.webp" srcset="https://getdevdone.com/images/index/hero@2x.webp 2x" alt="hero image" class="image" width="1441" height="700" loading="eager" fetchpriority="high">
+        <div class="list">
+            <div class="item">
+                <div class="container container--top">
+                    <h1 class="highlight highlight--large">Engineering Partner<br>for Digital Agencies</h1>
+                    <div class="text">21 years of reliable delivery protecting client relationships, expanding<br>agency capacity, and driving scale</div>
+                    <a href="#contact" class="btn btn-primary">Let's Discuss Your Project</a>
                 </div>
-                <div class="hero-image">
-                    <div class="placeholder-image">
-                        <div class="placeholder-icon">🖼️</div>
-                        <div class="placeholder-text">Hero Image Placeholder</div>
+                <div class="marquee">
+                    <div class="container">
+                        <div class="marquee-title text-body-16-m">Trusted by 15,000+ agencies in the US and Europe</div>
+                    </div>
+                    <div class="marquee-list">
+                        <img src="https://getdevdone.com/images/index/logo-m-eezy.svg" alt="logo" class="marquee-item" width="87" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-mr-white-creative.svg" alt="logo" class="marquee-item" width="117" height="28">
+                        <img src="https://getdevdone.com/images/index/logo-m-adesso.svg" alt="logo" class="marquee-item" width="111" height="50">
+                        <img src="https://getdevdone.com/images/index/logo-m-230.svg" alt="logo" class="marquee-item" width="47" height="40">
+                        <img src="https://getdevdone.com/images/index/logo-m-a-d.svg" alt="logo" class="marquee-item" width="76" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-havas.svg" alt="logo" class="marquee-item" width="114" height="24">
+                        <img src="https://getdevdone.com/images/index/logo-m-vml.svg" alt="logo" class="marquee-item" width="110" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-unum.svg" alt="logo" class="marquee-item" width="92" height="28">
+                        <img src="https://getdevdone.com/images/index/logo-m-eezy.svg" alt="logo" class="marquee-item" width="87" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-mr-white-creative.svg" alt="logo" class="marquee-item" width="117" height="28">
+                        <img src="https://getdevdone.com/images/index/logo-m-adesso.svg" alt="logo" class="marquee-item" width="111" height="50">
+                        <img src="https://getdevdone.com/images/index/logo-m-230.svg" alt="logo" class="marquee-item" width="47" height="40">
+                        <img src="https://getdevdone.com/images/index/logo-m-a-d.svg" alt="logo" class="marquee-item" width="76" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-havas.svg" alt="logo" class="marquee-item" width="114" height="24">
+                        <img src="https://getdevdone.com/images/index/logo-m-vml.svg" alt="logo" class="marquee-item" width="110" height="32">
+                        <img src="https://getdevdone.com/images/index/logo-m-unum.svg" alt="logo" class="marquee-item" width="92" height="28">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="client-logos">
+    <section class="section section-porcelain section-numbers">
         <div class="container">
-            <div class="client-logos-title">Trusted by 15,000+ agencies in the US and Europe</div>
-            <div class="logos-scroll">
-                <div class="logo-item"><div class="logo-placeholder">Company A</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company B</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company C</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company D</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company E</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company F</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company G</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company H</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company A</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company B</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company C</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company D</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company E</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company F</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company G</div></div>
-                <div class="logo-item"><div class="logo-placeholder">Company H</div></div>
-            </div>
-        </div>
-    </section>
-
-    <section class="stats">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <div class="stat-number">24h</div>
-                    <div class="stat-label">Engagement start</div>
+            <div class="list">
+                <div class="item">
+                    <div class="title">24h</div>
+                    <div class="details">Engagement start</div>
                 </div>
-                <div class="stat-item">
-                    <div class="stat-number">21</div>
-                    <div class="stat-label">Years trusted by agencies worldwide</div>
+                <div class="item">
+                    <div class="title">21 years</div>
+                    <div class="details">Trusted by agencies worldwide</div>
                 </div>
-                <div class="stat-item">
-                    <div class="stat-number">131K+</div>
-                    <div class="stat-label">Projects delivered</div>
+                <div class="item">
+                    <div class="title">131,000+</div>
+                    <div class="details">Projects delivered</div>
                 </div>
             </div>
         </div>
@@ -1080,33 +1311,31 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="footer-logo">
-                        <div class="logo-icon" style="width: 32px; height: 32px; font-size: 18px;">G</div>
-                        GetDevDone
+                        <img src="https://getdevdone.com/images/header/logo-gdd.svg" alt="GetDevDone" style="height: 32px; width: auto;">
                     </div>
                     <p>Engineering partner for digital agencies</p>
                     <div class="social-links">
-                        <a href="#" class="social-link">f</a>
-                        <a href="#" class="social-link">𝕏</a>
-                        <a href="#" class="social-link">in</a>
+                        <a href="https://www.facebook.com/getdevdone/" class="social-link" target="_blank">f</a>
+                        <a href="https://x.com/GetDevDone" class="social-link" target="_blank">𝕏</a>
+                        <a href="https://www.linkedin.com/company/getdevdone/" class="social-link" target="_blank">in</a>
                     </div>
                 </div>
                 <div>
                     <div class="footer-title">Navigation</div>
                     <ul class="footer-links">
-                        <li><a href="#">AI Studio</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Services for Agencies</a></li>
-                        <li><a href="#">Case Studies</a></li>
-                        <li><a href="#">Who We Are</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Contact</a></li>
+                        <li><a href="/ai-studio.html">AI Studio</a></li>
+                        <li><a href="/ai-engineering-services.html">Services</a></li>
+                        <li><a href="/case-studies.html">Case Studies</a></li>
+                        <li><a href="/who-we-are.html">Who We Are</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div>
                     <div class="footer-title">Get in touch</div>
                     <ul class="footer-links">
                         <li><a href="mailto:service@getdevdone.com">service@getdevdone.com</a></li>
-                        <li><a href="tel:+18887249414">+1.888.724.9414</a></li>
+                        <li><a href="tel:+1.888.724.9414">+1.888.724.9414</a></li>
                     </ul>
                 </div>
                 <div>
@@ -1130,9 +1359,7 @@
     </footer>
 
     <script>
-        // 简单的下拉菜单交互增强
         document.addEventListener('DOMContentLoaded', function() {
-            // 平滑滚动
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function(e) {
                     const href = this.getAttribute('href');
@@ -1148,7 +1375,6 @@
                 });
             });
             
-            // 表单提交
             const form = document.querySelector('form');
             if (form) {
                 form.addEventListener('submit', function(e) {
